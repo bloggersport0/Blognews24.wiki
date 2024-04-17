@@ -12,9 +12,14 @@ Our goal is to understand our customers' specific needs and translate them into 
 Our passion is to create something beautiful, unique, and outstanding.
 
 **Contact Info:**
+
 A&T Formulation
+
 **Address:** 2 Tallis Street London EC4Y 0AB
+
 **Phone:** +44 7925 194490
+
 **Email:** [hello@atformulation.com](hello@atformulation.com)
+
 **Website:** [https://www.atformulation.com](https://www.atformulation.com)
 
